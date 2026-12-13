@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dra. Sofia Sales — Biomedicina Estética</title>
+<meta name="claude:search" content="Site de uma página para uma biomédica esteta, com procedimentos faciais, resultados de antes e depois, vídeos explicativos, perguntas frequentes e contato por WhatsApp. Visual claro em off-white com detalhes prateados e tipografia serifada elegante. Landing page de clínica de estética.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F7F5F0;--bg2:#EFECE5;--card:#FCFBF8;--ink:#2B2D30;--soft:#6B6E73;--line:#D9D6CF;--silver:#A9AEB4;--silver-d:#7E848B;--metal:linear-gradient(120deg,#8E949B 0%,#D9DCE0 30%,#A3A8AE 50%,#E6E8EB 70%,#8E949B 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;margin:0}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:28px}
+em{font-style:italic;color:var(--silver-d)}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:96px 0}
+.tag{font-size:13px;color:var(--silver-d);letter-spacing:.04em;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.tag::before{content:"";width:34px;height:1px;background:var(--metal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:40px;font:500 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;border:1px solid transparent;transition:.25s}
+.btn.main{background:var(--ink);color:var(--bg)}.btn.main:hover{background:#45484c}
+.btn.ghost{border-color:var(--silver);color:var(--ink);background:transparent}.btn.ghost:hover{background:var(--card)}
+.btn:focus-visible,button:focus-visible{outline:2px solid var(--silver-d);outline-offset:3px}
+.rule{height:1px;background:var(--metal);border:0;margin:0}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:26px;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:12px}.logo b{font-weight:500}.mono{width:46px;height:46px;flex:none}
+.logo span{background:linear-gradient(120deg,#6F757C,#A9AEB4 45%,#7E848B);-webkit-background-clip:text;background-clip:text;color:transparent;font-style:italic}
+nav{display:flex;gap:26px;font-size:14px}nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--ink)}
+header .btn{min-height:42px;padding:0 20px;font-size:14px}
+@media(max-width:900px){nav{display:none}}
+@media(max-width:420px){header .btn{display:none}}
+</style>
+<header><div class="wrap">
+<a class="logo" href="#topo"><svg class="mono" viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7E848B"/><stop offset=".35" stop-color="#E4E6E9"/><stop offset=".55" stop-color="#9DA2A8"/><stop offset=".8" stop-color="#D8DBDF"/><stop offset="1" stop-color="#80868D"/></linearGradient></defs><circle cx="30" cy="30" r="28" fill="none" stroke="url(#sg)" stroke-width="1.2"/><circle cx="30" cy="30" r="24.5" fill="none" stroke="url(#sg)" stroke-width=".5"/><g font-family="Cormorant Garamond,serif" font-size="34" text-anchor="middle"><text x="33" y="43.5" fill="#C9CDD1">S</text><text x="28.5" y="40.5" fill="url(#sg)" stroke="#F7F5F0" stroke-width="1.4" paint-order="stroke">S</text></g></svg><b>Dra. Sofia <span>Sales</span></b></a>
+<nav><a href="#procedimentos">Procedimentos</a><a href="#resultados">Resultados</a><a href="#pele">Pele</a><a href="#descubra">Descubra</a><a href="#doutora">A Doutora</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
+<a class="btn main" href="#contato">Agendar avaliação</a>
+</div></header>
+
+<style>
+.hero{padding:70px 0 90px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.hero h1{font-size:clamp(46px,7vw,84px);line-height:1}
+.hero p.lead{font-size:18px;color:var(--soft);max-width:520px;margin:24px 0 32px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.creds{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:38px;font-size:14px;color:var(--soft)}
+.creds b{font-weight:600;color:var(--ink)}
+.frame{position:relative;aspect-ratio:4/5;border-radius:220px 220px 18px 18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(40,40,45,.35)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame-wrap{position:relative;padding:14px}
+.frame-wrap::before{content:"";position:absolute;inset:0;border-radius:232px 232px 26px 26px;padding:1px;background:var(--metal);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.badge{position:absolute;left:-18px;bottom:46px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;font-size:13px;box-shadow:0 14px 30px -18px rgba(0,0,0,.3)}
+.badge strong{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.frame-wrap{max-width:420px;margin:0 auto}.badge{left:0}}
+</style>
+<section class="hero" id="topo"><div class="wrap">
+<div>
+<div class="tag">Biomedicina estética</div>
+<h1>Beleza que respeita <em>quem você é.</em></h1>
+<p class="lead">Procedimentos faciais e cuidados com a pele feitos com técnica, segurança e um olhar individual, para resultados naturais que realçam o seu melhor.</p>
+<div class="ctas"><a class="btn main" href="#contato">Agendar minha avaliação</a><a class="btn ghost" href="#procedimentos">Ver procedimentos</a></div>
+<div class="creds"><span><b>Biomédica</b> esteta</span><span>CRBM <b>00000</b></span><span><b>Cidade</b> – UF</span></div>
+</div>
+<div class="frame-wrap reveal">
+<div class="frame"><img src="assets/sofia.jpg" alt="Dra. Sofia Sales" style="object-position:50% 15%"></div>
+<div class="badge"><strong>Avaliação individual</strong>protocolo feito para a sua pele</div>
+</div>
+</div></section>
+
+<style>
+.marquee{background:var(--ink);color:#E8E9EB;overflow:hidden;padding:18px 0}
+.track{display:flex;gap:40px;width:max-content;animation:run 38s linear infinite;font-family:"Cormorant Garamond",serif;font-size:24px;font-style:italic}
+.track span{display:flex;gap:40px;align-items:center;white-space:nowrap}
+.track i{font-style:normal;color:var(--silver);font-size:14px}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<style>
+.ess .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:46px}
+.ess article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px 28px}
+.ess .n{font-family:"Cormorant Garamond",serif;font-size:44px;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.ess h3{margin:12px 0 10px}.ess p{color:var(--soft);margin:0}
+@media(max-width:820px){.ess .grid{grid-template-columns:1fr}}
+</style>
+<section class="ess"><div class="wrap">
+<div class="tag">Nossa essência</div>
+<h2>Cuidado com ciência, <em>resultado com naturalidade.</em></h2>
+<div class="grid">
+<article class="reveal"><div class="n">I</div><h3>Naturalidade</h3><p>Cada procedimento é planejado para valorizar seus traços, nunca para transformar você em outra pessoa.</p></article>
+<article class="reveal"><div class="n">II</div><h3>Segurança</h3><p>Produtos regularizados, biossegurança rigorosa e técnica baseada em anatomia e evidência científica.</p></article>
+<article class="reveal"><div class="n">III</div><h3>Acolhimento</h3><p>Escuta atenta, explicação clara de cada etapa e acompanhamento depois do procedimento.</p></article>
+</div></div></section>
+
+<style>
+#procedimentos{background:var(--bg2)}
+.proc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:56px 0;border-bottom:1px solid var(--line)}
+.proc:last-of-type{border-bottom:0}
+.proc.flip .media{order:2}
+.proc p{color:var(--soft);font-size:17px}
+.proc ul{list-style:none;padding:0;margin:18px 0 26px;display:grid;gap:8px}
+.proc li{display:flex;gap:12px;align-items:baseline}.proc li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--metal);transform:translateY(-2px)}
+.media{display:grid;gap:12px}
+.media.two{grid-template-columns:1fr 1fr}
+.shot{position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;background:#ddd;border:0;padding:0}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.shot:hover img{transform:scale(1.03)}
+.shot .lbl{position:absolute;left:12px;bottom:12px;background:rgba(252,251,248,.92);font:500 12px Manrope,sans-serif;padding:6px 12px;border-radius:20px;color:var(--ink)}
+.more{display:inline-flex;align-items:center;gap:12px;font:500 15px Manrope,sans-serif;background:none;border:0;cursor:pointer;color:var(--ink);padding:6px 0;min-height:44px}
+.play{width:46px;height:46px;border-radius:50%;background:var(--metal);display:grid;place-items:center}
+.play::after{content:"";border-left:12px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+@media(max-width:820px){.proc{grid-template-columns:1fr;gap:28px}.proc.flip .media{order:0}}
+.others{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:20px}
+.others article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.others h3{font-size:24px;margin-bottom:8px}.others p{margin:0;color:var(--soft);font-size:15px}
+.note{font-size:13px;color:var(--soft);margin-top:26px}
+</style>
+<section id="procedimentos"><div class="wrap">
+<div class="tag">Procedimentos</div>
+<h2>Estética facial <em>avançada.</em></h2>
+<div id="resultados"></div>
+
+<div class="proc">
+<div class="media two">
+<button class="shot" data-src="assets/botox-1.jpg"><img src="assets/botox-1.jpg" alt="Antes e depois de toxina botulínica na testa, glabela e pés de galinha" loading="lazy"><span class="lbl">Caso 1 · antes e depois</span></button>
+<button class="shot" data-src="assets/botox-2.jpg"><img src="assets/botox-2.jpg" alt="Antes e depois de toxina botulínica em testa e glabela" loading="lazy"><span class="lbl">Caso 2 · antes e depois</span></button>
+</div>
+<div>
+<div class="tag">Rugas de expressão</div>
+<h3 style="font-size:40px">Toxina botulínica</h3>
+<p>Suaviza as linhas da testa, da região entre as sobrancelhas e os "pés de galinha", relaxando a musculatura de forma controlada. A expressão continua sua, só que mais leve e descansada.</p>
+<ul><li>Previne e suaviza rugas dinâmicas</li><li>Procedimento rápido, sem afastamento da rotina</li><li>Efeito visível em poucos dias</li></ul>
+<button class="more" data-video="assets/video-botox.mp4" data-title="Toxina botulínica"><span class="play"></span>Saiba mais em vídeo</button>
+</div>
+</div>
+
+<div class="proc flip">
+<div class="media">
+<button class="shot" data-src="assets/labial-1.jpg"><img src="assets/labial-1.jpg" alt="Antes e depois de preenchimento labial, vista frontal" loading="lazy"><span class="lbl">Caso 1</span></button>
+<div class="media two">
+<button class="shot" data-src="assets/labial-2.jpg"><img src="assets/labial-2.jpg" alt="Antes e depois de preenchimento labial, vista lateral" loading="lazy"><span class="lbl">Caso 2</span></button>
+<button class="shot" data-src="assets/labial-3.jpg"><img src="assets/labial-3.jpg" alt="Antes e depois de preenchimento labial com hidratação" loading="lazy"><span class="lbl">Caso 3</span></button>
+</div>
+</div>
+<div>
+<div class="tag">Ácido hialurônico</div>
+<h3 style="font-size:40px">Preenchimento labial</h3>
+<p>Devolve volume, contorno e hidratação aos lábios com ácido hialurônico, respeitando as proporções do seu rosto. O objetivo é um lábio bonito, macio e com cara de seu.</p>
+<ul><li>Contorno e definição</li><li>Volume na medida certa</li><li>Hidratação e viço</li></ul>
+<button class="more" data-video="assets/video-labial.mp4" data-title="Preenchimento labial"><span class="play"></span>Saiba mais em vídeo</button>
+</div>
+</div>
+
+<div class="proc">
+<div class="media">
+<button class="shot" data-src="assets/harmonizacao.jpg" style="aspect-ratio:1"><img src="assets/harmonizacao.jpg" alt="Antes e depois de harmonização facial" loading="lazy"><span class="lbl">Antes e depois</span></button>
+</div>
+<div>
+<div class="tag">Equilíbrio e proporção</div>
+<h3 style="font-size:40px">Harmonização facial</h3>
+<p>Um conjunto de técnicas planejado para equilibrar as proporções do rosto, tratar sinais de envelhecimento e devolver firmeza e contorno, sempre com resultado natural.</p>
+<ul><li>Plano personalizado após avaliação</li><li>Combinação de técnicas conforme a necessidade</li><li>Rejuvenescimento sem exageros</li></ul>
+<a class="btn ghost" href="#contato">Quero uma avaliação</a>
+</div>
+</div>
+
+<div class="tag" style="margin-top:40px">Outros procedimentos</div>
+<div class="others" id="others"></div>
+<p class="note">Indicações, número de sessões e valores dependem de avaliação individual. Imagens publicadas com autorização das pacientes; os resultados variam de pessoa para pessoa.</p>
+</div></section>
+
+<style>
+.pele .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+.pele p{color:var(--soft);font-size:17px}
+.care{display:grid;gap:0;margin:24px 0;border-top:1px solid var(--line)}
+.care div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-family:"Cormorant Garamond",serif;font-size:24px}
+.care .more{font-size:13px;gap:8px}.care .play{width:34px;height:34px}.care .play::after{border-left-width:9px;border-top-width:6px;border-bottom-width:6px}
+.soon{font:500 12px Manrope,sans-serif;color:var(--soft)}
+@media(max-width:820px){.pele .wrap{grid-template-columns:1fr}}
+</style>
+<section class="pele" id="pele"><div class="wrap">
+<button class="shot reveal" data-src="assets/acne.jpg"><img src="assets/acne.jpg" alt="Evolução de pele acneica, antes e depois do tratamento" loading="lazy"><span class="lbl">Evolução da pele acneica</span></button>
+<div>
+<div class="tag">Saúde da pele</div>
+<h2>Evolução da pele <em>acneica.</em></h2>
+<p>Conheça os cuidados relacionados a este tratamento:</p>
+<div class="care">
+<div>Limpeza de pele</div>
+<div>Peelings químicos</div>
+<div>Tratamento da acne</div>
+<div>Skincare personalizado</div>
+</div>
+<p style="font-size:15px">Protocolos definidos individualmente, conforme avaliação das necessidades da pele.</p>
+<a class="btn main" href="#contato">Avaliar minha pele</a>
+</div>
+<style>
+.lcard{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:30px}
+.lcard .shot{border-radius:0;min-height:280px}
+.lcard .txt{padding:clamp(24px,4vw,44px);align-self:center}
+.lcard h3{font-size:36px;margin-bottom:10px}
+.lcard details{border:0;margin-top:6px}.lcard summary{font:500 15px Manrope,sans-serif;padding:10px 0;justify-content:flex-start;gap:10px}
+.lcard ul{margin:0 0 6px;padding-left:18px;color:var(--soft)}
+@media(max-width:720px){.lcard{grid-template-columns:1fr}.lcard .shot{aspect-ratio:4/3;min-height:0}}
+</style>
+<div class="lcard reveal">
+<button class="shot" data-src="assets/limpeza.jpg"><img src="assets/limpeza.jpg" alt="Limpeza de pele com máscara e vapor" loading="lazy"></button>
+<div class="txt">
+<div class="tag">Cuidado essencial</div>
+<h3>Limpeza de pele</h3>
+<p>Remove cravos, impurezas e o excesso de oleosidade, desobstrui os poros e deixa a pele pronta para absorver melhor os ativos. É a base de qualquer tratamento e ajuda muito no controle da acne.</p>
+<a class="btn ghost" href="#contato" style="margin-top:8px">Quero agendar</a>
+</div>
+</div>
+</div></section>
+
+<style>
+.doc{background:var(--ink);color:#ECEDEF}
+.doc .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:60px;align-items:center}
+.doc .tag{color:var(--silver)}
+.doc em{color:var(--silver)}
+.doc p{color:#BFC2C6}
+.portrait{aspect-ratio:4/5;border-radius:18px;border:1px dashed #6b6f75;display:grid;place-items:center;text-align:center;color:#8b9096;font-size:14px;padding:20px}
+.doc blockquote{margin:30px 0 0;padding-left:22px;border-left:1px solid var(--silver);font-family:"Cormorant Garamond",serif;font-size:26px;font-style:italic;color:#fff;line-height:1.3}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chips span{border:1px solid #55595f;border-radius:30px;padding:6px 14px;font-size:13px}
+@media(max-width:820px){.doc .wrap{grid-template-columns:1fr}.portrait{max-width:380px}}
+</style>
+<section class="doc" id="doutora"><div class="wrap">
+<img class="portrait" src="assets/sofia.jpg" alt="Dra. Sofia Sales" style="object-fit:cover;padding:0;border:0" loading="lazy">
+<div>
+<div class="tag">A Doutora</div>
+<h2>Dra. Sofia <em>Sales</em></h2>
+<p>Biomédica formada, dedicada à estética facial e à saúde da pele. Acredita que um bom resultado começa por ouvir a paciente, entender a rotina dela e montar um plano seguro, sem exageros. (Texto de exemplo — a bio dela entra aqui.)</p>
+<div class="chips"><span>Toxina botulínica</span><span>Preenchimento labial</span><span>Harmonização facial</span><span>Tratamento da acne</span><span>Peelings</span></div>
+<blockquote>"Meu trabalho é fazer você se reconhecer no espelho, só que mais descansada e confiante."</blockquote>
+</div>
+</div></section>
+
+<style>
+.quiz{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quiz .wrap{max-width:920px}
+.qbox{margin-top:36px;background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,44px)}
+.qbar{height:3px;background:var(--line);border-radius:3px;margin-bottom:26px;overflow:hidden}.qbar i{display:block;height:100%;background:var(--metal);transition:width .4s}
+.qstep{font-size:13px;color:var(--soft)}
+.qbox h3{font-size:clamp(26px,3.4vw,34px);margin:6px 0 22px}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.opt{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font:15px/1.4 Manrope,sans-serif;color:var(--ink);cursor:pointer;min-height:56px;transition:.2s}
+.opt:hover{border-color:var(--silver-d);transform:translateY(-2px)}
+.opt small{display:block;color:var(--soft);font-size:13px;margin-top:3px}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:12px;flex-wrap:wrap}
+.link{background:none;border:0;color:var(--soft);font:14px Manrope,sans-serif;cursor:pointer;min-height:44px;text-decoration:underline}
+.res{display:grid;gap:14px;margin:8px 0 22px}
+.res article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.res article.top{border-color:var(--silver-d);box-shadow:0 12px 30px -20px rgba(0,0,0,.35)}
+.res h4{margin:0 0 4px;font:500 24px "Cormorant Garamond",serif}.res p{margin:0;color:var(--soft);font-size:15px}
+.res .pill{display:inline-block;font-size:12px;border:1px solid var(--silver);border-radius:20px;padding:2px 10px;margin-bottom:8px;color:var(--silver-d)}
+</style>
+<section class="quiz" id="descubra"><div class="wrap">
+<div class="tag">Descubra seu procedimento</div>
+<h2>O que você deseja <em>para a sua pele?</em></h2>
+<p style="color:var(--soft);max-width:600px">Responda três perguntas rápidas e veja quais tratamentos combinam com o seu objetivo. É uma orientação inicial; a indicação final é sempre feita na avaliação.</p>
+<div class="qbox" id="qbox" aria-live="polite"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:46px;counter-reset:s}
+.steps article{border-top:1px solid var(--silver);padding-top:20px;counter-increment:s}
+.steps article::before{content:counter(s);font-family:"Cormorant Garamond",serif;font-size:40px;color:var(--silver-d)}
+.steps h3{font-size:24px;margin:6px 0 8px}.steps p{color:var(--soft);margin:0;font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+</style>
+<section><div class="wrap">
+<div class="tag">Como funciona</div>
+<h2>Do primeiro contato <em>ao resultado.</em></h2>
+<div class="steps">
+<article class="reveal"><h3>Primeiro contato</h3><p>Você chama no WhatsApp e conta o que deseja melhorar.</p></article>
+<article class="reveal"><h3>Avaliação</h3><p>Análise do rosto e da pele, histórico e expectativas.</p></article>
+<article class="reveal"><h3>Plano personalizado</h3><p>Indicação dos procedimentos, etapas e cuidados.</p></article>
+<article class="reveal"><h3>Acompanhamento</h3><p>Retorno e orientações para manter o resultado.</p></article>
+</div></div></section>
+
+<style>
+#duvidas{background:var(--bg2)}
+#duvidas .wrap{max-width:860px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-family:"Cormorant Garamond",serif;font-size:24px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Manrope,sans-serif;font-weight:300;font-size:26px;color:var(--silver-d);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--soft)}
+</style>
+<section id="duvidas"><div class="wrap">
+<div class="tag">Dúvidas frequentes</div>
+<h2 style="margin-bottom:26px">Antes de agendar, <em>tire suas dúvidas.</em></h2>
+<div id="faq"></div>
+</div></section>
+
+<style>
+.contact .wrap{max-width:860px}.info{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.info{display:grid;gap:22px;margin:30px 0}
+.info div{border-top:1px solid var(--line);padding-top:14px}
+.info small{display:block;color:var(--soft);font-size:13px}
+.info b{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:500}
+.map{border-radius:18px;background:var(--bg2);border:1px dashed var(--silver);display:grid;place-items:center;min-height:320px;color:var(--soft);font-size:14px;text-align:center;padding:20px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contato"><div class="wrap">
+<div>
+<div class="tag">Agenda e contato</div>
+<h2>Vamos cuidar de <em>você?</em></h2>
+<div class="info">
+<div><small>WhatsApp</small><b>(00) 00000-0000</b></div>
+<div><small>Instagram</small><b>@dra.sofiasales</b></div>
+<div><small>Endereço</small><b>Rua Exemplo, 000 — Cidade</b></div>
+<div><small>Horário</small><b>Segunda a sábado, com hora marcada</b></div>
+</div>
+<a class="btn main" href="#contato">Agendar pelo WhatsApp</a>
+</div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0;font-size:13px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+</style>
+<footer><div class="wrap">
+<span><b style="color:var(--ink)">Dra. Sofia Sales</b> · Biomédica · CRBM 00000</span>
+<span>Resultados variam de pessoa para pessoa. © 2026</span>
+</div></footer>
+
+<style>
+.modal{position:fixed;inset:0;z-index:50;background:rgba(20,21,23,.86);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal .box{position:relative;max-width:min(1000px,100%);max-height:100%}
+.modal img{max-height:86vh;border-radius:12px}
+.modal video{max-height:86vh;width:auto;border-radius:12px;background:#000}
+.modal .t{color:#fff;font-family:"Cormorant Garamond",serif;font-size:24px;margin-bottom:10px}
+.close{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);font-size:22px;cursor:pointer;transform:translate(30%,-30%)}
+</style>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box"><button class="close" aria-label="Fechar">×</button><div id="mc"></div></div></div>
+
+<script>
+{
+const P=['Toxina botulínica','Preenchimento labial','Harmonização facial','Skinbooster','Bioestimulador de colágeno','Microagulhamento','Limpeza de pele','Peelings químicos','Tratamento da acne','Fios de PDO'];
+const half='<span>'+P.map(p=>p+'<i>✦</i>').join('')+'</span>';
+document.getElementById('track').innerHTML=half+half;
+
+const O=[['Microtox','Toxina aplicada de forma superficial para controlar oleosidade, fechar poros e dar textura mais lisa.'],['Skinbooster','Hidratação profunda com ácido hialurônico para uma pele mais viçosa e luminosa.'],['Bioestimulador de colágeno','Estimula a produção natural de colágeno, devolvendo firmeza e sustentação.'],['Microagulhamento','Estimula a renovação da pele, melhorando textura, manchas e cicatrizes de acne.'],['Fios de PDO','Fios absorvíveis que ajudam na sustentação e no estímulo de colágeno.'],['Enzimas','Tratamento para gordura localizada, como a papada.']];
+document.getElementById('others').innerHTML=O.map(([t,d])=>`<article class="reveal"><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const F=[['O resultado fica artificial?','Não é esse o objetivo. Cada plano é feito para respeitar seus traços e proporções, buscando um resultado natural.'],['Os procedimentos doem?','O desconforto costuma ser leve. Quando indicado, usamos anestésico tópico para deixar tudo mais confortável.'],['Quanto tempo dura o resultado?','Depende do procedimento e do organismo. A toxina botulínica dura em média de 4 a 6 meses; o preenchimento, mais tempo. Tudo é explicado na avaliação.'],['Quanto custa?','Os valores são passados depois da avaliação, porque cada plano é individual.'],['Posso fazer mais de um procedimento no mesmo dia?','Em muitos casos, sim. A indicação é feita na avaliação, conforme sua pele e seus objetivos.'],['Quais são os cuidados depois?','Você recebe orientações por escrito para cada procedimento e acompanhamento no pós.']];
+document.getElementById('faq').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const D={botox:['Toxina botulínica','Suaviza e previne rugas de expressão na testa, entre as sobrancelhas e nos olhos.'],labial:['Preenchimento labial','Contorno, volume e hidratação para os lábios, com resultado natural.'],harmo:['Harmonização facial','Plano completo para equilibrar proporções e devolver contorno ao rosto.'],bio:['Bioestimulador de colágeno','Estimula colágeno e devolve firmeza e sustentação à pele.'],fios:['Fios de PDO','Sustentação e estímulo de colágeno em áreas com flacidez.'],skin:['Skinbooster','Hidratação profunda para uma pele mais viçosa e luminosa.'],micro:['Microagulhamento','Renova a pele e melhora textura, manchas e marcas de acne.'],microtox:['Microtox','Controla oleosidade e deixa os poros menos aparentes.'],limpeza:['Limpeza de pele','Remove impurezas e prepara a pele para os demais cuidados.'],peeling:['Peelings químicos','Renovação da pele para manchas, textura e acne.'],acne:['Tratamento da acne','Protocolo individual para controlar a acne e tratar suas marcas.'],enz:['Enzimas','Tratamento para gordura localizada, como a papada.']};
+const Q=[
+['O que mais te incomoda hoje?',[['Rugas de expressão','testa, entre as sobrancelhas, olhos',{botox:3,microtox:1}],['Lábios','finos, sem contorno ou ressecados',{labial:3,skin:1}],['Flacidez e contorno','rosto menos firme, perda de definição',{harmo:3,bio:3,fios:2}],['Acne e oleosidade','espinhas, cravos, poros dilatados',{acne:3,limpeza:2,peeling:2,microtox:1}],['Pele opaca ou com marcas','manchas, textura, cicatrizes',{micro:3,skin:2,peeling:2}],['Papada','gordura localizada no queixo',{enz:3,harmo:1}]]],
+['Qual resultado você busca?',[['Prevenir','cuidar antes que os sinais apareçam',{botox:1,skin:1,limpeza:1}],['Suavizar o que já apareceu','melhora visível, mas discreta',{botox:1,bio:1,micro:1,peeling:1}],['Uma mudança mais completa','rosto mais equilibrado como um todo',{harmo:2,bio:1,labial:1}]]],
+['Qual a sua faixa de idade?',[['Até 25 anos','',{limpeza:1,acne:1,labial:1}],['De 26 a 40 anos','',{botox:1,skin:1}],['Acima de 40 anos','',{bio:2,harmo:1,fios:1}]]]];
+const qb=document.getElementById('qbox');let st=0,sc={};
+const draw=()=>{
+ if(st<Q.length){const[t,os]=Q[st];
+  qb.innerHTML=`<div class="qbar"><i style="width:${st/Q.length*100}%"></i></div><div class="qstep">Pergunta ${st+1} de ${Q.length}</div><h3>${t}</h3><div class="opts">${os.map((o,i)=>`<button class="opt" data-i="${i}">${o[0]}${o[1]?`<small>${o[1]}</small>`:''}</button>`).join('')}</div>${st?'<div class="qnav"><button class="link" data-back>Voltar</button></div>':''}`;return}
+ const top=Object.entries(sc).sort((a,b)=>b[1]-a[1]).slice(0,3);
+ qb.innerHTML=`<div class="qbar"><i style="width:100%"></i></div><div class="qstep">Seu resultado</div><h3>Os tratamentos que mais combinam com você</h3><div class="res">${top.map(([k],i)=>`<article class="${i?'':'top'}">${i?'':'<span class="pill">Mais indicado</span>'}<h4>${D[k][0]}</h4><p>${D[k][1]}</p></article>`).join('')}</div><p style="font-size:13px;color:var(--soft);margin:0 0 18px">Orientação inicial, que não substitui a avaliação presencial. Na consulta, a Dra. Sofia confirma o melhor plano para você.</p><div class="qnav"><a class="btn main" href="#contato">Vamos cuidar de você</a><button class="link" data-reset>Refazer</button></div>`;
+};
+let hist=[];
+qb.addEventListener('click',e=>{
+ const o=e.target.closest('.opt');
+ if(o){const w=Q[st][1][+o.dataset.i][2];hist.push(w);for(const k in w)sc[k]=(sc[k]||0)+w[k];st++;draw();return}
+ if(e.target.closest('[data-back]')){const w=hist.pop();for(const k in w)sc[k]-=w[k];st--;draw();return}
+ if(e.target.closest('[data-reset]')){st=0;sc={};hist=[];draw()}
+});
+draw();
+
+const m=document.getElementById('modal'),mc=document.getElementById('mc');
+const close=()=>{m.classList.remove('open');mc.innerHTML=''};
+document.addEventListener('click',e=>{
+ const s=e.target.closest('.shot');if(s){mc.innerHTML=`<img src="${s.dataset.src}" alt="">`;m.classList.add('open');return}
+ const v=e.target.closest('[data-video]');if(v){mc.innerHTML=`<div class="t">${v.dataset.title}</div><video src="${v.dataset.video}" controls autoplay playsinline></video>`;m.classList.add('open');return}
+ if(e.target===m||e.target.closest('.close'))close();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
