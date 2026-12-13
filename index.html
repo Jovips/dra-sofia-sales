@@ -56,14 +56,24 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 .hcta{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 26px;border-radius:40px;text-decoration:none;font:600 11.5px Manrope,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#1f2023;background:var(--metal);background-size:200% 100%;box-shadow:0 8px 24px -10px rgba(226,228,231,.45),inset 0 0 0 1px rgba(255,255,255,.35);transition:background-position .5s,transform .25s}
 .hcta:hover{background-position:100% 0;transform:translateY(-1px)}
 .hcta svg{width:16px;height:16px}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(169,174,180,.45);background:transparent;cursor:pointer;place-items:center;flex:none;margin-left:auto}
+.burger i{display:block;width:18px;height:1.5px;background:var(--onDark);position:relative;transition:.3s}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--onDark);transition:.3s}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+header.open .burger i{background:transparent}header.open .burger i::before{top:0;transform:rotate(45deg)}header.open .burger i::after{top:0;transform:rotate(-45deg)}
+@media(max-width:1060px){.burger{display:grid}
+nav{display:flex!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;padding:8px 20px 20px;background:#1F2124;box-shadow:0 30px 40px -20px rgba(0,0,0,.6);border-bottom:1px solid rgba(169,174,180,.3);clip-path:inset(0 0 100% 0);transition:clip-path .45s cubic-bezier(.2,.7,.2,1)}
+header.open nav{clip-path:inset(0 0 0 0)}
+nav a{padding:15px 4px;border-bottom:1px dotted rgba(169,174,180,.3);font-size:12.5px;letter-spacing:.2em}nav a::after{display:none}}
 @media(max-width:1260px){nav{gap:18px}nav a{letter-spacing:.1em}.hcta{padding:0 20px;letter-spacing:.14em}}
-@media(max-width:1060px){nav{display:none}}@media(max-width:430px){.hcta{display:none}}
+@media(max-width:430px){.hcta{display:none}}
 </style>
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7E848B"/><stop offset=".35" stop-color="#E4E6E9"/><stop offset=".55" stop-color="#9DA2A8"/><stop offset=".8" stop-color="#D8DBDF"/><stop offset="1" stop-color="#80868D"/></linearGradient>
 <symbol id="ss" viewBox="0 0 60 60"><g font-family="Cormorant Garamond,serif" font-size="34" text-anchor="middle"><text x="33" y="43.5" fill="#8E949B" opacity=".55">S</text><text x="28.5" y="40.5" fill="url(#sg)">S</text></g></symbol><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></symbol></defs></svg>
 <header><div class="wrap">
 <a class="logo" href="#topo"><svg class="mono" viewBox="0 0 60 60"><ellipse cx="30" cy="30" rx="28" ry="28" fill="none" stroke="url(#sg)" stroke-width="1"/><ellipse cx="30" cy="30" rx="24.5" ry="24.5" fill="none" stroke="url(#sg)" stroke-width="1.1" stroke-dasharray=".1 2.4" stroke-linecap="round"/><use href="#ss" x="1" y="1" width="58" height="58"/></svg><span class="nm"><b>Dra. Sofia <span>Sales</span></b><small>biomedicina estética</small></span></a>
 <nav><a href="#procedimentos">Procedimentos</a><a href="#pratica">Na prática</a><a href="#resultados">Resultados</a><a href="#descubra">Descubra</a><a href="#doutora">A Doutora</a><a href="#contato">Contato</a></nav>
+<button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i></button>
 <a class="hcta" href="https://wa.me/553187142440?text=Ol%C3%A1%2C%20Dra.%20Sofia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
 </div></header>
 
@@ -76,7 +86,7 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 .hero .wm{font-size:min(60vw,720px);right:-6%;top:-12%}
 .stage{position:relative;justify-self:center;width:min(100%,430px);padding:30px 0}
 .capsule{position:relative;aspect-ratio:3/4.3;border-radius:999px;overflow:hidden;background:#111;box-shadow:0 40px 80px -30px #000}
-.capsule img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.capsule img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .capsule:hover img{transform:scale(1.06)}
 .stage .ring{inset:4px -22px;border-radius:999px}
 .stage .ring2{inset:-14px 10px;border-radius:999px;border-style:solid;border-width:1px;border-color:rgba(169,174,180,.3)}
@@ -100,7 +110,7 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 </div>
 <div class="stage reveal">
 <div class="dots ring"></div><div class="dots ring2"></div>
-<div class="capsule"><img src="assets/sofia.jpg" alt="Dra. Sofia Sales"></div>
+<div class="capsule"><img src="assets/sofia-hero.jpg" alt="Dra. Sofia Sales"></div>
 <div class="seal" aria-hidden="true">
 <svg class="txt" viewBox="0 0 150 150"><path id="cp" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0" fill="none"/><text font-family="Manrope,sans-serif" font-size="10.4" letter-spacing="2.6" fill="url(#sg)"><textPath href="#cp">DRA. SOFIA SALES ✦ BIOMÉDICA ESTETA ✦ </textPath></text></svg>
 <svg class="c" viewBox="0 0 60 60"><circle cx="30" cy="30" r="29" fill="none" stroke="url(#sg)" stroke-width=".8" stroke-dasharray=".1 2.4" stroke-linecap="round"/><use href="#ss"/></svg>
@@ -249,7 +259,18 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 .pele .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
 .pele p{color:var(--soft);font-size:17px}
 .care{display:grid;margin:24px 0;border-top:1px solid var(--line)}
-.care div{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-family:"Cormorant Garamond",serif;font-size:24px}
+.care button{display:flex;align-items:center;gap:14px;width:100%;padding:15px 4px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font-family:"Cormorant Garamond",serif;font-size:24px;text-align:left;cursor:pointer;transition:padding .3s,color .3s}
+.care button:hover,.care button.on{padding-left:14px}
+.care button span{flex:1}
+.care .chev{font:300 22px Manrope,sans-serif;background:none;color:var(--sil2);-webkit-text-fill-color:currentColor;transition:transform .35s;font-style:normal}
+.care button.on .chev{transform:rotate(45deg)}
+.care button .spark{transition:transform .5s}.care button.on .spark,.care button:hover .spark{transform:rotate(90deg) scale(1.3)}
+.lwrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.7,.2,1),margin .55s;margin-top:0}
+.lwrap.open{grid-template-rows:1fr;margin-top:40px}
+.lwrap>div{overflow:hidden}
+.lcard{margin-top:0!important;transform:translateY(-20px);opacity:0;transition:transform .55s,opacity .45s}
+.lwrap.open .lcard{transform:none;opacity:1}
+.lcard .txt>*{transition:opacity .25s}.lcard.sw .txt>*{opacity:0}
 .acne{border-radius:22px;overflow:hidden;position:relative}
 .acne span{position:absolute;left:14px;bottom:14px;background:rgba(246,245,242,.92);color:#222;font-size:12px;padding:6px 12px;border-radius:20px}
 .lcard{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);background:var(--dark);color:var(--onDark);border-radius:24px;overflow:hidden;margin-top:40px;position:relative}
@@ -267,11 +288,11 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 <div class="tag">Saúde da pele</div>
 <h2>Evolução da pele <em>acneica.</em></h2>
 <p>Conheça os cuidados relacionados a este tratamento:</p>
-<div class="care"><div><i class="spark"></i>Limpeza de pele</div><div><i class="spark"></i>Peelings químicos</div><div><i class="spark"></i>Tratamento da acne</div><div><i class="spark"></i>Skincare personalizado</div></div>
+<div class="care" id="care"><button data-k="0"><i class="spark"></i><span>Limpeza de pele</span><em class="chev" aria-hidden="true">+</em></button><button data-k="1"><i class="spark"></i><span>Peelings químicos</span><em class="chev" aria-hidden="true">+</em></button><button data-k="2"><i class="spark"></i><span>Tratamento da acne</span><em class="chev" aria-hidden="true">+</em></button><button data-k="3"><i class="spark"></i><span>Skincare personalizado</span><em class="chev" aria-hidden="true">+</em></button></div>
 <p style="font-size:15px">Protocolos definidos individualmente, conforme avaliação das necessidades da pele.</p>
 </div>
 </div>
-<div class="lcard reveal"><img src="assets/limpeza.jpg" alt="Limpeza de pele com máscara e vapor" loading="lazy"><div class="txt"><div class="dots"></div><div class="tag">Cuidado essencial</div><h3>Limpeza de pele</h3><p>Remove cravos, impurezas e o excesso de oleosidade, desobstrui os poros e deixa a pele pronta para absorver melhor os ativos. É a base de qualquer tratamento e ajuda muito no controle da acne.</p><a class="btn main" href="https://wa.me/553187142440?text=Ol%C3%A1%2C%20Dra.%20Sofia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" style="margin-top:8px"><svg class="wi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Quero agendar</a></div></div>
+<div class="lwrap" id="lwrap"><div><div class="lcard" id="lcard"><img src="assets/limpeza.jpg" alt="Tratamento facial com máscara e vapor" loading="lazy"><div class="txt"><div class="dots"></div><div class="tag">Cuidado da pele acneica</div><h3 id="lt"></h3><p id="ld"></p><a class="btn main" href="https://wa.me/553187142440?text=Ol%C3%A1%2C%20Dra.%20Sofia!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" style="margin-top:8px"><svg class="wi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa"/></svg>Quero agendar</a></div></div>
 </div></section>
 
 <style>
@@ -324,7 +345,7 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 .doc .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}
 .arch{position:relative;padding:18px}
 .arch .ph{border-radius:220px 220px 24px 24px;overflow:hidden;position:relative;z-index:1}
-.arch img{aspect-ratio:4/5;object-fit:cover;object-position:50% 10%;width:100%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.arch img{aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;width:100%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .arch .ph:hover img{transform:scale(1.06)}
 .arch .dots{inset:0;border-radius:236px 236px 32px 32px}
 .doc blockquote{margin:28px 0 0;padding-left:22px;border-left:2px dotted var(--sil);font-family:"Cormorant Garamond",serif;font-size:27px;font-style:italic;color:#fff;line-height:1.3}
@@ -332,14 +353,14 @@ nav a:hover,nav a.on{color:#fff}nav a:hover::after,nav a.on::after{transform:non
 @media(max-width:820px){.doc .grid{grid-template-columns:1fr}.arch{max-width:380px}}
 </style>
 <section class="doc dk" id="doutora"><div class="wm" aria-hidden="true">Ss</div><div class="wrap"><div class="grid">
-<div class="arch reveal"><div class="dots"></div><div class="ph"><img src="assets/sofia.jpg" alt="Dra. Sofia Sales" loading="lazy"></div></div>
+<div class="arch reveal"><div class="dots"></div><div class="ph"><img src="assets/sofia-hero.jpg" alt="Dra. Sofia Sales" loading="lazy"></div></div>
 <div>
 <div class="tag">A Doutora</div>
 <h2>Dra. Sofia <em>Sales</em></h2>
 <p>Biomédica formada, dedicada à estética facial e à saúde da pele. Acredita que um bom resultado começa por ouvir a paciente, entender a rotina dela e montar um plano seguro, sem exageros.</p>
 <div class="tags"><span><i class="spark"></i>Toxina botulínica</span><span><i class="spark"></i>Preenchimento labial</span><span><i class="spark"></i>Harmonização facial</span><span><i class="spark"></i>Tratamento da acne</span></div>
 <blockquote>"Meu trabalho é fazer você se reconhecer no espelho, só que mais descansada e confiante."</blockquote>
-</div></div></div></section>
+</div></div></div></div></div></section>
 
 <style>
 .how{background:var(--light)}
@@ -488,6 +509,16 @@ const setPal=p=>{root.dataset.pal=p;document.querySelectorAll('.pal button').for
 document.querySelectorAll('.pal button').forEach(b=>b.onclick=()=>setPal(b.dataset.p));
 try{const s=localStorage.getItem('pal');if(s)setPal(s)}catch(e){}
 
+const CR=[['Limpeza de pele','Higienização profunda, desobstrução dos poros e remoção de comedões.'],['Peelings químicos','Renovação da pele e auxílio na melhora da acne, textura e manchas.'],['Tratamento da acne','Protocolos individualizados para auxiliar no controle das lesões inflamatórias.'],['Skincare personalizado','Orientação sobre rotina de cuidados, escolha de produtos e manutenção dos resultados.']];
+const lw=document.getElementById('lwrap'),lcd=document.getElementById('lcard'),cb=[...document.querySelectorAll('#care button')];
+const fill=k=>{document.getElementById('lt').textContent=CR[k][0];document.getElementById('ld').textContent=CR[k][1]};
+cb.forEach(b=>b.onclick=()=>{const k=+b.dataset.k,was=b.classList.contains('on');cb.forEach(x=>x.classList.remove('on'));
+ if(was){lw.classList.remove('open');return}
+ b.classList.add('on');
+ if(lw.classList.contains('open')){lcd.classList.add('sw');setTimeout(()=>{fill(k);lcd.classList.remove('sw')},250)}else{fill(k);lw.classList.add('open');setTimeout(()=>lw.scrollIntoView({behavior:'smooth',block:'nearest'}),300)}});
+const hd=document.querySelector('header'),bg=document.getElementById('burger');
+bg.onclick=()=>{const o=hd.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{hd.classList.remove('open');bg.setAttribute('aria-expanded',false)}));
 const nl=[...document.querySelectorAll('nav a')];const spy=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)nl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});nl.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));if(t)spy.observe(t)});
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
